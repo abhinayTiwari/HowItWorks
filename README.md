@@ -2,6 +2,8 @@
 
 An interactive field guide to everyday mechanisms. React, TypeScript, Vite, Tailwind, Motion and original SVG illustrations. Browser-only; no account, backend, analytics, remote runtime API or paid service.
 
+**Live app:** https://abhinaytiwari.github.io/HowItWorks/
+
 ## Run
 
 Use Node.js 24 LTS and npm.
