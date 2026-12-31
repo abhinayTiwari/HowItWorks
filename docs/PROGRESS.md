@@ -35,4 +35,6 @@ No backend, remote runtime services, analytics or user accounts. Storage version
 
 Expand the content library per MASTER_SPEC (washing machine, water supply, house construction next, per docs/DEVELOPMENT_INSTRUCTIONS.md Stage 3 priority order); reuse `src/visualizations/shared.tsx`'s `Callout` for their leader-line labels. Consider adding focused physics tests for edge cases as new models are introduced. Defer accessibility/performance/cross-browser audits to the stabilization phase as planned.
 
-No repository was created and no external publication was performed.
+## Publication
+
+The owner authorized public GitHub publication this session (previously blocked per AGENTS.md pending explicit authorization). The owner created the repository and pushed the initial commit directly (outside this session); it is public at https://github.com/abhinayTiwari/HowItWorks. The owner chose the MIT License for the software; added `LICENSE` and updated `docs/LICENSING.md` to record that content/visual-asset/branding terms remain a separate, undecided question. `.github/workflows/deploy.yml` (GitHub Actions → GitHub Pages) was already present and `ci.yml` passed on the initial push, but the first Pages deploy failed because the repository's Settings → Pages → Source had not yet been switched to "GitHub Actions" — a one-time manual step only the owner can do. Once set, the already-pushed workflow will deploy automatically; intended URL is https://abhinaytiwari.github.io/HowItWorks/.
